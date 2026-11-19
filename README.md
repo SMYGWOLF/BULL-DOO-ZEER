@@ -10,7 +10,7 @@ my favorite DJs are Deadmau5 & Daft Punk & Justice & Skrillex :-)
 and my favorite cartoons right now are aqua teen hunger force & the oblongs 
 
 
-![hells yeah](https://files.catbox.moe/umtjea.gif)
+![hells yeah](https://files.catbox.moe/umtjea.gif) ![𝓵𝓲𝓽𝓽𝓵𝓮 𝓯𝓾𝓬𝓴𝓲𝓷𝓰 𝓮𝓪𝓻𝓵 🤡](https://file.garden/ahWuKInD2hEJ56yC/big%20earl(1).jpg)
 
 ```
 ⣿⣿⣿⠿⠛⠛⠋⠛⠛⠿⣿⣿⣿⣿⣿⣿⣿⣿⡿⠟⠛⠛⠙⠛⠻⢿⣿⣿⣿⣿
